@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChurchID</title>
+    <!-- Link TO CSS -->
+    <link rel="stylesheet" href="asset/style.css">
+    <!-- Box Icons -->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <a href="#" class="logo">
+            <img src="asset/img/360_F_127244320_6Qvf3GWlctcJR4ArKFz8FSa3XPkW2Bqy - Diedit.png" alt="">
+            <audio id="music" src="jojos-golden-wind_kL2WElB.mp3"></audio>
+        </a>
+        <!-- Menu-Icon -->
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <!-- Links -->
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#Dukung Gereja">Care Church</a></li>
+            <li><a href="hof.html">Serve With GOD NOW!!!!</a></li>
+        </ul>
+        <!-- Icon -->
+        <div class="header-icon">
+            <i class='bx bx-info-circle'></i>
+            <i class='bx bx-search' id="search-icon"></i>
+        </div>
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="search" name="" id="" placeholder="Search Here...">
+        </div>
+    </header>
+    <!-- Home -->
+    <section class="home" id="home">
+        <div class="home-text">
+            <h1>welcome to Church ID <br> </h1>
+            <p>Church ID membantu kamu berjalan lebih dekat dengan Tuhan — melalui ibadah, pelayanan, dan kebersamaan
+                dalam satu komunitas iman.</p>
+        </div>
+        <div class="home-img">
+            <img src="img/" alt="">
+        </div>
+    </section>
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="asset/img/angkat tangan.avif" alt="">
+        </div>
+        <div class="about-text">
+            <h2>ChurchID</h2>
+            <p>Church ID adalah ruang digital yang membantu jemaat bertumbuh dan melayani Tuhan dengan lebih mudah</p>
+            <p>Melalui fitur ibadah, pelayanan, dan dukungan gereja, setiap orang dapat terhubung dalam kasih dan
+                panggilan iman.</p>
+            <p>Bersama Church ID, jadikan teknologi sebagai sarana untuk semakin dekat dengan Tuhan dan gereja-Nya.</p>
+        </div>
+
+    </section>
+    <!-- Products -->
+    <section class="Dukung Gereja" id="Dukung Gereja">
+        <div class="heading">
+            <h2>Care Church</h2>
+        </div>
+        <!-- Container -->
+        <div class="products-container">
+            <div class="box">
+                <img src="asset/img/8-1500x750.jpg" alt="">
+                <h3>Church Progress </h3>
+                <div class="content">
+                </div>
+            </div>
+            <div class="progress-container">
+                <p>Dana Pembangunan Gereja</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress"></div>
+                </div>
+                <p id="progress-text"></p>
+            </div>
+
+            <style>
+                .progress-container {
+                    width: 100%;
+                    max-width: 400px;
+                    margin: 10px auto;
+                    font-family: sans-serif;
+                }
+
+                .progress-bar {
+                    background: #e0e0e0;
+                    border-radius: 15px;
+                    overflow: hidden;
+                    height: 20px;
+                }
+
+                .progress-fill {
+                    background: linear-gradient(90deg, #4caf50, #8bc34a);
+                    height: 100%;
+                    width: 0%;
+                    transition: width 0.8s ease;
+                    border-radius: 15px;
+                }
+            </style>
+
+            <script>
+                const current = 75000000;   // nilai terkini
+                const target = 100000000;   // target
+                const progress = (current / target) * 100;
+
+                document.getElementById("progress").style.width = progress + "%";
+                document.getElementById("progress-text").textContent = progress.toFixed(1) + "% terkumpul";
+            </script>
+
+            <div class="box">
+                <img src="asset/img/act of love.webp" alt="">
+                <h3>ActOfLove</h3>
+                <div class="content">
+                </div>
+            </div>
+            <div class="progress-container">
+                <p>ActOfLove</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressBar"></div>
+                </div>
+                <p id="progressText"></p>
+            </div>
+
+            <style>
+                .progress-container {
+                    width: 100%;
+                    max-width: 400px;
+                    margin: 10px auto;
+                    font-family: sans-serif;
+                }
+
+                .progress-bar {
+                    background: #e0e0e0;
+                    border-radius: 15px;
+                    overflow: hidden;
+                    height: 20px;
+                }
+
+                .progress-fill {
+                    background: linear-gradient(90deg, #4caf50, #8bc34a);
+                    height: 100%;
+                    width: 0%;
+                    transition: width 0.8s ease;
+                    border-radius: 15px;
+                }
+            </style>
+
+            <script>
+                // Gunakan nama variabel berbeda agar tidak bentrok
+                const currentAmount_1 = 85000000;   // nilai terkini
+                const targetAmount_1 = 100000000;   // target
+                const progressValue_1 = (currentAmount_1 / targetAmount_1) * 100;
+
+                document.getElementById("progressBar").style.width = progressValue_1 + "%";
+                document.getElementById("progressText").textContent = progressValue_1.toFixed(1) + "% terkumpul";
+            </script>
+            <div class="box">
+                <img src="asset/img/college.avif" alt="">
+                <h3>HopeFund</h3>
+                <div class="content">
+                </div>
+            </div>
+            <div class="progress-container">
+                <p><b>HopeFund</b></p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressBar_1"></div>
+                </div>
+                <p id="progressText_1"></p>
+            </div>
+
+            <style>
+                .progress-container {
+                    width: 100%;
+                    max-width: 400px;
+                    margin: 15px auto;
+                    font-family: "Poppins", sans-serif;
+                }
+
+                .progress-bar {
+                    background: #e0e0e0;
+                    border-radius: 15px;
+                    overflow: hidden;
+                    height: 20px;
+                    margin-bottom: 5px;
+                }
+
+                .progress-fill {
+                    background: linear-gradient(90deg, #4caf50, #8bc34a);
+                    height: 100%;
+                    width: 0%;
+                    transition: width 0.8s ease;
+                    border-radius: 15px;
+                }
+            </style>
+
+            <script>
+                const progress_1 = 89;
+
+
+                // Set progress bar 1
+                document.getElementById("progressBar_1").style.width = progress_1 + "%";
+                document.getElementById("progressText_1").textContent = progress_1 + "% terkumpul";
+
+                // Set progress bar 2
+                document.getElementById("progressBar_2").style.width = progress_2 + "%";
+                document.getElementById("progressText_2").textContent = progress_2 + "% terkumpul";
+
+                // Set progress bar 3
+                document.getElementById("progressBar_3").style.width = progress_3 + "%";
+                document.getElementById("progressText_3").textContent = progress_3 + "% terkumpul";
+            </script>
+            <div class="box">
+                <img src="asset/img/youth.avif" alt="">
+                <h3>NextWave Ministry</h3>
+                <div class="content">
+                </div>
+            </div>
+
+
+            <div class="progress-container">
+                <p><b>NextWave Ministry</b></p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressBar_2"></div>
+                </div>
+                <p id="progressText_2"></p>
+            </div>
+
+
+
+            <style>
+                .progress-container {
+                    width: 100%;
+                    max-width: 400px;
+                    margin: 15px auto;
+                    font-family: "Poppins", sans-serif;
+                }
+
+                .progress-bar {
+                    background: #e0e0e0;
+                    border-radius: 15px;
+                    overflow: hidden;
+                    height: 20px;
+                    margin-bottom: 5px;
+                }
+
+                .progress-fill {
+                    background: linear-gradient(90deg, #4caf50, #8bc34a);
+                    height: 100%;
+                    width: 0%;
+                    transition: width 0.8s ease;
+                    border-radius: 15px;
+                }
+            </style>
+
+            <script>
+                const progress_2 = 40;
+                const progress_3 = 97;
+
+                // Set progress bar 1
+
+                // Set progress bar 2
+                document.getElementById("progressBar_2").style.width = progress_2 + "%";
+                document.getElementById("progressText_2").textContent = progress_2 + "% terkumpul";
+            </script>
+
+
+
+
+
+
+        </div>
+
+    </section>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        <p>&#169; ChurchID All Right Reserved</p>
+    </div>
+    <aside></aside>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Link To JS -->
+    <script src="asset/main.js"></script>
+</body>
+
+</html>
